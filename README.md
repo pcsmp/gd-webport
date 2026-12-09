@@ -9,6 +9,7 @@
 ## Play Online
 
 **[Play Geometry Dash](https://gd.pcsmp.net/)**
+Built-in Globed online support!
 
 Open the link, wait for the game to load, and start playing.
 
